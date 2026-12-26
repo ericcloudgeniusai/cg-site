@@ -2325,6 +2325,13 @@ main {
   .page-case-studies .opening-turn .opening-sub {
     margin-left: 52px;
   }
+  /* the right block starts on the page's second column, and the figures beside it stay clear of it */
+  .home-products .crossing, .case-opening-grid {
+    grid-template-columns: minmax(0,1fr) calc(50% - var(--gutter));
+  }
+  .case-opening-grid .figure {
+    font-size: min(60px,calc(5vw - 12px));
+  }
 }
 
 @media (max-width:800px) {
